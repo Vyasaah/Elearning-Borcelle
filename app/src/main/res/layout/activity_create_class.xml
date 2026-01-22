@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/borcelle_bg_light"
+    android:padding="24dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="32dp">
+
+        <ImageView
+            android:id="@+id/btnBack"
+            android:layout_width="32dp"
+            android:layout_height="32dp"
+            android:src="@android:drawable/ic_menu_revert"
+            app:tint="@color/borcelle_text"
+            android:background="?attr/selectableItemBackgroundBorderless"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:text="Create New Class"
+            android:textSize="20sp"
+            android:textStyle="bold"
+            android:textColor="@color/borcelle_text"/>
+    </LinearLayout>
+
+    <TextView
+        android:text="Class Name"
+        android:textStyle="bold"
+        android:textColor="@color/borcelle_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/etClassName"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_input_rounded"
+        android:paddingHorizontal="16dp"
+        android:hint="e.g. Mathematics 101"
+        android:inputType="textCapWords"
+        android:textColor="@color/borcelle_text"/>
+
+    <TextView
+        android:text="Subject / Topic"
+        android:textStyle="bold"
+        android:textColor="@color/borcelle_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/etSubject"
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="16dp"
+        android:background="@drawable/bg_input_rounded"
+        android:paddingHorizontal="16dp"
+        android:hint="e.g. Algebra"
+        android:inputType="text"
+        android:textColor="@color/borcelle_text"/>
+
+    <TextView
+        android:text="Description (Optional)"
+        android:textStyle="bold"
+        android:textColor="@color/borcelle_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"/>
+
+    <EditText
+        android:id="@+id/etDescription"
+        android:layout_width="match_parent"
+        android:layout_height="100dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="32dp"
+        android:background="@drawable/bg_input_rounded"
+        android:padding="16dp"
+        android:gravity="top"
+        android:hint="Brief description about the class..."
+        android:textColor="@color/borcelle_text"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnCreateClass"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Create Class"
+        android:textStyle="bold"
+        android:textColor="@color/white"
+        app:backgroundTint="@color/borcelle_blue"
+        app:cornerRadius="8dp"/>
+
+</LinearLayout>
